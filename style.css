@@ -1,0 +1,190 @@
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff;
+    color: #000;
+    overflow-x: hidden;
+}
+a {
+    text-decoration: none;
+    color: inherit;
+}
+ul {
+    list-style: none;
+}
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 60px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.nav-links a {
+    font-size: 15px;
+    font-weight: 500;
+    color: #000;
+    transition: opacity 0.3s;
+}
+.nav-links a:hover {
+    opacity: 0.6;
+}
+.resume-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    background: #000;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+.resume-btn:hover {
+    opacity: 0.85;
+    transform: translateY(-1px);
+}
+.download-icon {
+    font-size: 16px;
+}
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 20px 60px 80px;
+    min-height: calc(100vh - 80px);
+    gap: 60px;
+}
+.hero-content {
+    flex: 1;
+    max-width: 600px;
+}
+.hero-title {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0 12px;
+    margin-bottom: 28px;
+    line-height: 1.15;
+}
+.greeting,
+.name,
+.role,
+.location,
+.location-bold {
+    font-size: 52px;
+    color: #000;
+}
+.greeting {
+    font-weight: 400;
+}
+.name,
+.role,
+.location,
+.location-bold {
+    font-weight: 800;
+}
+.role-outline {
+    font-size: 52px;
+    font-weight: 800;
+    color: transparent;
+    -webkit-text-stroke: 2px #000;
+}
+.hero-description {
+    font-size: 16px;
+    font-weight: 400;
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 32px;
+    max-width: 480px;
+}
+.interests {
+    margin-bottom: 40px;
+}
+.interests-label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #000;
+    margin-bottom: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+.interests-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.interest-tag {
+    padding: 8px 18px;
+    border: 1.5px solid #000;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #000;
+    transition: all 0.3s;
+}
+.interest-tag:hover {
+    background: #000;
+    color: #fff;
+}
+.social-links {
+    display: flex;
+    gap: 14px;
+}
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border: 2px solid #000;
+    border-radius: 8px;
+    background: #fff;
+    color: #000;
+    transition: all 0.3s;
+}
+.social-btn:hover {
+    background: #000;
+    color: #fff;
+}
+.social-btn i {
+    font-size: 20px;
+}
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 520px;
+    border: 3px solid #000;
+    padding: 16px;
+    background: #fff;
+    aspect-ratio: 3/4;
+    max-height: 560px;
+}
+.profile-photo {
+    display: block;
+    width: 105%;
+    height: 106.5%;
+    object-fit: cover;
+    filter: grayscale(5%);
+    transition: filter 0.5s;
+}
+.profile-photo:hover {
+    filter: grayscale(0%);
+}
